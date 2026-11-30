@@ -209,38 +209,38 @@ const channels = [
   {
     group: 'S B S',
     list: [
-      {name: 'SBS 파워FM', freq: 107.7, url: 'https://radio.bsod.kr/stream/?stn=sbs&ch=powerfm', json: 'schedule/sbs-powerfm.json'},
-      {name: 'SBS 러브FM', freq: 103.5, url: 'https://radio.bsod.kr/stream/?stn=sbs&ch=lovefm', json: 'schedule/sbs-lovefm.json'},
-      {name: 'SBS 고릴라디오M', freq: 88.5, url: 'https://radio.bsod.kr/stream/?stn=sbs&ch=dmb', json: 'schedule/sbs-gorillam.json'}
+      {name: 'SBS 파워FM', freq: 107.7, url: 'https://radiolive.sbs.co.kr/powerpc/powerfm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTYwMzk2MTUsInBhdGgiOiIvcG93ZXJmbS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjAxZTc1ZjEyLTQ1ZTctNGI5Ny04YWU2LTg4YjYxZTEzMjJjZiIsImlhdCI6MTc5NTk5NjQxNX0.OKp29nQrcnTTD4_MeAOQvUmdv5bfgJZP50hsgpAjmBE', json: 'schedule/sbs-powerfm.json'},
+      {name: 'SBS 러브FM', freq: 103.5, url: 'https://radiolive.sbs.co.kr/lovepc/lovefm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTYwNDM3ODUsInBhdGgiOiIvbG92ZWZtLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiZjIxZDZmN2YtODNmYS00MDcyLWE4YTAtZTE2ODQ4ZjFmNzg3IiwiaWF0IjoxNzk2MDAwNTg1fQ.Qfwa-6nQRECcShEDJ9MrvnchTaLSXR5kglQ9FfUNWwg', json: 'schedule/sbs-lovefm.json'},
+      {name: 'SBS 고릴라디오M', freq: 88.5, url: 'https://radiolive.sbs.co.kr/sbsdmbpc/sbsdmb.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTYwNzI1ODcsInBhdGgiOiIvc2JzZG1iLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiMzE2NzlkMGItZGViMS00N2FmLTk0NmItZjhiODk1NjczZmU5IiwiaWF0IjoxNzk2MDI5Mzg3fQ.Q_zEyb4EmNs063JxdbW1NXspSqsX7pdmmasv71uNOzU', json: 'schedule/sbs-gorillam.json'}
     ]
   },
   {
     group: 'M B C',
     list: [
-      {name: 'MBC FM4U', freq: 91.9, url: 'https://radio.bsod.kr/stream/?stn=mbc&ch=fm4u', json: 'schedule/mbc-fm4u.json'},
-      {name: 'MBC 표준FM', freq: 95.9, url: 'https://radio.bsod.kr/stream/?stn=mbc&ch=sfm', json: 'schedule/mbc-standardfm.json'},
-      {name: 'MBC 올댓뮤직', freq: 100.7, url: 'https://radio.bsod.kr/stream/?stn=mbc&ch=chm', json: 'schedule/mbc-allthatmusic.json'}
+      {name: 'MBC FM4U', freq: 91.9, url: 'https://minimw.imbc.com/dmfm/_definst_/mfm.stream/playlist.m3u8?_lsu_sa_=60316E18136130F4E04E058532E1B94AC5883265330C929E365043a9F6DD33D650a7839730628745A070301160bE611F061373CF75BA7A775E585E210D48D89E01D892D95973D612527624558E06B33EF3ABF643B00CE2894F110D542891E4146D319D15F63E1867845A1F81B393CADD', json: 'schedule/mbc-fm4u.json'},
+      {name: 'MBC 표준FM', freq: 95.9, url: 'https://minisw.imbc.com/dsfm/_definst_/sfm.stream/playlist.m3u8?_lsu_sa_=6A315D1B23393694514FD5CC3251D64F85763CE5F80F72B13FF020aE9688372689a5F3E93172FA4570E53271BBbDE1D8010BAD936D54B7363B34A4E04FBF6FE6611EB6170D6FF78C014C9360BC8396397191095720B29875B43B69169E7370182BE32F3B39E9AAF11B1ACF8817D42152', json: 'schedule/mbc-standardfm.json'},
+      {name: 'MBC 올댓뮤직', freq: 100.7, url: 'https://minicw.imbc.com/dchm/_definst_/chm.stream/playlist.m3u8?_lsu_sa_=6FE1F815839F39742E4945B83811304AF5A33875490712713F406Ba3462A323684a213803FC27C41D072348123bA3151CB565A5E5D7F35C16B2B8A23E81C0EDFF72AEE82CD61A800DCAC95997040A69D0E511B2A0A7A4C384D4A94D1C45569AD2E4494F3B21C7050D6DE0D3807942FCB', json: 'schedule/mbc-allthatmusic.json'}
     ]
   },
   {
     group: 'K B S',
     list: [
-      {name: 'KBS CoolFM', freq: 89.1, url: 'https://radio.bsod.kr/stream/?stn=kbs&ch=2fm', json: 'schedule/kbs-coolfm.json'},     // ← 콤마 추가!
-      {name: 'KBS HappyFM', freq: 106.1, url: 'https://radio.bsod.kr/stream/?stn=kbs&ch=2radio', json: 'schedule/kbs-happyfm.json'},
-      {name: 'KBS ClassicFM', freq: 93.1, url: 'https://radio.bsod.kr/stream/?stn=kbs&ch=1fm', json: 'schedule/kbs-classicfm.json'},
-      {name: 'KBS 1Radio', freq: 97.3, url: 'https://radio.bsod.kr/stream/?stn=kbs&ch=1radio', json: 'schedule/kbs-1radio.json'},
-      {name: 'KBS 3Radio', freq: 104.9, url: 'https://radio.bsod.kr/stream/?stn=kbs&ch=3radio', json: 'schedule/kbs-3radio.json'}
+      {name: 'KBS CoolFM', freq: 89.1, url: 'https://2fm-ad.gscdn.kbs.co.kr/2fm_ad_192_1.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8yZm0tYWQuZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTYxNzg3MDN9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=cD~Xk9nzqfgH7WJ~ZcrrLF7yrwDu75fAYkLlWUB6BOS6IwCuxf5rl8YVb9Xsk52XTRfD2tkuotx9xh3C8P-ihYp4zki~~uJUmYvY7WRJD8IuxjMxS-rxNnE1cKye-EwPOxjjipRzXZ5uN5n9ALreb7xfTavmxoWJL0~ZQz70UWKquzgQx~Rq6cGEEXSjP9-tOBQ1p6XCPlmGE6ROKmkz6zh-fN~23zTwlmigZ0XsuBzUwKUmluw4BK5qu8Yk3SQ3WCwxVHKuyL~~FpDfSIr~pXINHD8XLXEgJx5-Rb0EJSkiCm0Vyj10QA8WchbsTzviWIeWHypaY22j8bOF06x3~g__', json: 'schedule/kbs-coolfm.json'},     // ← 콤마 추가!
+      {name: 'KBS HappyFM', freq: 106.1, url: 'https://2radio-ad.gscdn.kbs.co.kr/2radio_ad_192_1.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8ycmFkaW8tYWQuZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTYxNzk3NjF9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=gm~fxUYk6ctLWn756BYlaVqo9xNmTcv9M8khsegiQRpj0v~xUgGZ5pYTNPQUTDiE9zITLjBylLEMAf-S2X-Z-YKx2--JqZdcnoszli0nfPkAyDP693xIB0IL3x6CRHMRF5168oFWSYEDwfIOI~xwtMjkMooL7aTiu5KQEnD25vbznNRQzic4NsL42pbcZkdTqhJPX3ELo7he1BrJYoanUQJsMrHJSVwrzmtKjtv82G62NsHL4GSlb5eKiOXiInGH4Z-L2lS2I7Fa5e7jKzOx2FeQsME4usvmHA0RkrplqTFIBFLEiYcE3KtzWygcyOQ0x3pXUjApu~sLs6mHxXDG2w__', json: 'schedule/kbs-happyfm.json'},
+      {name: 'KBS ClassicFM', freq: 93.1, url: 'https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTYxNzE5NTZ9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=UnlFyPOrRalxAl3ElfINDEovHmwQe8tP8P9Rl-sWYsL7qitnX9s2IZaZSgKIlokvNMW98n-Sqbs42KRYBtzrXhfKL9ezewHl0rWcoV9fgRNHMvkA6HiUY6SvnHSW0y2yCwASWtZiiFx0tApp9lyB04N-KBQevq3qZJ9uIV9THXdIB3ZL0pjMnbQFHblZrg9n~SaPicsHJw7q-BuVKmIboJsxBhdlksP1xy3gZXIKNyO5G5ZipVEa6TXwkhBYbyOeHAzJ09IxiPoyQqDe9yi~7wwA6jyG5E522F-TA~ZYzgIvtiZYTpjbKtAv2g1lEVu-T0kCAeZUrpuJMeOha52QEA__', json: 'schedule/kbs-classicfm.json'},
+      {name: 'KBS 1Radio', freq: 97.3, url: 'https://1radio.gscdn.kbs.co.kr/1radio_192_4.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xcmFkaW8uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTYxNjk1NDR9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=Z9lbNcCOMRAJxc-1DRWj6T7KhXRplNLMwtkZHOWvseYNwJeFbV7SwwAK95tRzT7aaEC3AITQoY7mU8ntAJDEf~cNwBKQxmx54m-IDVthlYe6V0tspAZYxWu8bA~7a0g1BsEsUm951Rwb2uBBPPEt4-hOpS6QteYFbr69dxTPSXUzxshAJqzNmOf0dqlyJryQ3nUNcOSPEq6Lf7NDvgPvqXPx9QNrZtqkjSLHoZRiTDstSsz3jHG4GjqRFQswISx7-Ri0EUoHIyXHetrKHWXB60oDERXOBJgQgqj85F-t6AHZHo5xmJoTqgOhugnN0y0-sg2H6iwA33ZRM0~mE2a-qw__', json: 'schedule/kbs-1radio.json'},
+      {name: 'KBS 3Radio', freq: 104.9, url: 'https://3radio.gscdn.kbs.co.kr/3radio_192_3.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8zcmFkaW8uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTYxODQ4MzV9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=kk-MVB1aYg1ncePTP58GvJRkLnXtAhtDPlD-rM9YmYJyVQy0HciBzeumll5xfkoP8-vF~gNbkhkhMevh7UCpOWX5yMwNBqdB-k8L0KRAFLs2C1TIsLAmAuLWM-SYClOpuRHcX~mLLWfOItiG-LOy9qAMMjcSwgD~OcjFJuKexyVgXZAnjpjgnTG8gqgw8MagDRDGVp7XvNMyidqlImt8eSWZGRFOH1~vEzvkK0lqizoAwrNh~9aD0S3GcDWFTor7d~vfyTiUDMn6M7AzvOxQKju8VX9WF9akLdTfKuD5w1nMlf7Q0SuPo4M-9Tu4R99vvqkww3cVwOh2AFoIRFjykg__', json: 'schedule/kbs-3radio.json'}
     ]
   },
   {
     group: 'E T C',  // ← 들여쓰기 맞춤
     list: [
-      {name: 'EBS FM', freq: 104.5, url: 'https://ebsonairiosaod.ebs.co.kr/fmradiobandiaod/bandiappaac/playlist.m3u8', json: 'schedule/ebs-fm.json'},
-      {name: 'TBS FM', freq: 95.1, url: 'https://radio.bsod.kr/stream/?stn=tbs&ch=fm'},
-      {name: 'TBS eFM', freq: 101.3, url: 'https://radio.bsod.kr/stream/?stn=tbs&ch=efm'},
-      {name: 'CBS 표준FM', freq: 98.1, url: 'https://radio.bsod.kr/stream/?stn=cbs&ch=sfm', json: 'schedule/cbs-standardfm.json'},
-      {name: 'CBS 음악FM', freq: 93.9, url: 'https://radio.bsod.kr/stream/?stn=cbs&ch=mfm', json: 'schedule/cbs-musicfm.json'},
-      {name: 'CBS JOY4U', freq: 90.1, url: 'https://radio.bsod.kr/stream/?stn=cbs&ch=joy4u', json: 'schedule/cbs-joy4u.json'}
+      {name: 'EBS FM', freq: 104.5, url: 'https://liveotu.ebs.co.kr/fm/fm.smil/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6Imh0dHBzOi8vbGl2ZW90dS5lYnMuY28ua3IvZm0vZm0uc21pbC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MTAxMDMzfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=mmk9E0KZ2yoyct0494J-YA7uxgtJe7DC7iQH49MHKp3djPG8QFVUn-5hAYL2AhWp9gLN8mZyAGyKXFIkRIYtweDavcxrtpySTFRIKzA9tdG6uWad1k~y8BbGYEhxpah3SMAJ3OXkTFTrFgy91fJnQZSvUnM-N39AoTlVMPdzrTE_&Key-Pair-Id=pub_liveotu.ebs.co.kr', json: 'schedule/ebs-fm.json'},
+      {name: 'TBS FM', freq: 95.1, url: 'https://cdnfm.tbs.seoul.kr/tbs/_definst_/tbs_fm_web_360.smil/playlist.m3u8'},
+      {name: 'TBS eFM', freq: 101.3, url: 'https://cdnefm.tbs.seoul.kr/tbs/_definst_/tbs_efm_web_360.smil/playlist.m3u8'},
+      {name: 'CBS 표준FM', freq: 98.1, url: 'https://m-aac.cbs.co.kr/mweb_cbs981/_definst_/cbs981.stream/playlist.m3u8', json: 'schedule/cbs-standardfm.json'},
+      {name: 'CBS 음악FM', freq: 93.9, url: 'https://m-aac.cbs.co.kr/mweb_cbs939/_definst_/cbs939.stream/playlist.m3u8', json: 'schedule/cbs-musicfm.json'},
+      {name: 'CBS JOY4U', freq: 90.1, url: 'https://m-aac.cbs.co.kr/mweb_cbscmc/_definst_/cbscmc.stream/playlist.m3u8', json: 'schedule/cbs-joy4u.json'}
     ]
   }
 ];
