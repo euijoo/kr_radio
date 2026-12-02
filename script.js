@@ -248,6 +248,16 @@ const channels = [
 // ========================================
 // 노이즈 생성
 // ========================================
+const noiseBuffer = ctx.createBuffer(1, ctx.sampleRate * 2, ctx.sampleRate);
+const noiseData = noiseBuffer.getChannelData(0);
+for (let i = 0; i < noiseData.length; i++) {
+  noiseData[i] = (Math.random() * 2 - 1) * 0.5;
+}
+const noise = ctx.createBufferSource();
+noise.buffer = noiseBuffer;
+noise.loop = true;
+noise.connect(noiseGain);
+noiseGain.connect(ctx.destination);
 noise.start();
 
 // ========================================
